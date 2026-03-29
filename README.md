@@ -2,6 +2,10 @@
 
 MCP (Model Context Protocol) server for the Voxie AI Phone Number Directory. Allows AI assistants to query information about AI services and get webchat URLs to interact with them.
 
+## Hosted deployment
+
+A hosted deployment is available on [Fronteir AI](https://fronteir.ai/mcp/sonnyflylock-voxie-ai-directory-mcp).
+
 ## Installation
 
 ```bash
